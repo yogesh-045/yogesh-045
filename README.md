@@ -22,7 +22,7 @@
   Cybersecurity Enthusiast | SOC Analyst | Blue Team
 </h3>
 
-<p align="center">   <a href="https://www.linkedin.com/in/yogesh-mali4">LinkedIn</a> •   <a href="https://yogesh-045.github.io/cybersecurity-portfolio/">Portfolio</a> •   <a href="https://tryhackme.com/p/yogesh06">TryHackMe</a></p>
+<p align="center">   <a href="https://www.linkedin.com/in/yogesh-mali4">LinkedIn</a> •   <a href="https://yogesh-cybersecurity-portfolio-hazel.vercel.app/">Portfolio</a> •   <a href="https://tryhackme.com/p/yogesh06">TryHackMe</a></p>
 
 ---
 
